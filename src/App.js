@@ -414,7 +414,7 @@ function App() {
               </span>
             </label>
             <div className="alias-row">
-              <span className="alias-prefix">localhost:8080/</span>
+              <span className="alias-prefix">Your Preferred Alias :/</span>
               <input
                 className="alias-input"
                 type="text"
